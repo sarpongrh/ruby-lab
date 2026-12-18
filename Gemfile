@@ -7,7 +7,7 @@ gem 'prawn', '~> 2.5.0'
 
 group :development do
   gem 'bundler-audit', '~> 0.9', require: false
-  gem 'debug', '~> 1.11.0', require: false
+  gem 'debug', '~> 1.11.2', require: false
   gem 'rake', '~> 13.4'
   gem 'rubocop', '~> 1.92', require: false
 end
